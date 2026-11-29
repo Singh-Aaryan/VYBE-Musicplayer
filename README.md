@@ -27,3 +27,30 @@ GET /api/songs, /api/songs/:id, /api/songs/:id/stream · POST /api/songs/:id/pla
 GET /api/albums(/:id), /api/artists(/:id), /api/genres, /api/home, /api/search?q=
 GET/POST/DELETE /api/favorites(/:songId) · GET/POST /api/recent(/:songId)
 GET/POST /api/playlists · GET/PUT/DELETE /api/playlists/:id · POST /api/playlists/:id/songs · DELETE /api/playlists/:id/songs/:songId
+
+# 🎧 VYBE – Music Player
+
+A modern music streaming web application built using React, Node.js, Express.js and MongoDB.
+
+## 🌐 Live Demo
+
+**[Visit VYBE Music Player](https://vybe-musicplayer.vercel.app/)**
+
+## 🛠️ Tech Stack
+
+- React.js
+- Vite
+- Node.js
+- Express.js
+- MongoDB Atlas
+- JWT Authentication
+- CSS
+
+## 🚀 Features
+
+- Music streaming
+- User authentication
+- Favorites
+- Playlists
+- Recently played songs
+- Responsive interface
